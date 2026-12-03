@@ -286,7 +286,10 @@ width="320" height="220">
 
 
 
+
+
 <br>
+
 
 
 
@@ -296,8 +299,8 @@ width="320" height="220">
 
 <tr>
 <td align="center" width="360">
-<a href="https://github.com/Dreamerol/NUMERICAL-ANALYSIS">
-<b>𝗡𝗨𝗠𝗘𝗥𝗜𝗖𝗔𝗟 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦</b>
+<a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY">
+<b>𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</b>
 </a>
 </td>
 
