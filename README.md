@@ -311,8 +311,8 @@ width="320" height="220">
 </td>
 
 <td align="center" width="360">
-<a href="https://github.com/Dreamerol/BOOK-CATALOG-APP-DJANGO">
-<b>𝗗𝗝𝗔𝗡𝗚𝗢 𝗖𝗔𝗧𝗔𝗟𝗢𝗚</b>
+<a href="https://github.com/Dreamerol/AI-SOLUTIONS">
+<b>𝗔𝗜 𝗦𝗢𝗟𝗨𝗧𝗜𝗢𝗡𝗦</b>
 </a>
 </td>
 </tr>
