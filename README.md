@@ -286,12 +286,7 @@ width="320" height="220">
 
 
 
-
-
-<br><br>
-
-
-
+<br>
 
 
 
@@ -330,21 +325,7 @@ width="320" height="220">
 
 
 
-
-
-
-
-
-
-
-
-
-
 <br><br><br><br><br>
-
-
-
-
 
 
 
@@ -356,7 +337,7 @@ width="320" height="220">
 <div align="center">
 
 <h1>
-👁️ <a href="https://github.com/Dreamerol/COMPUTER-VISION" target="_blank" style="text-decoration:none;">𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡</a>
+👁️ <a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM" target="_blank" style="text-decoration:none;">𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡</a>
 </h1>
 
 
@@ -377,7 +358,7 @@ width="320" height="220">
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/COMPUTER-VISION">
+<a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA%20-%20MULTI%20CAMERA.jpg"
     width="100%"
@@ -394,21 +375,7 @@ width="320" height="220">
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 <br><br><br><br><br><br>
-
-
-
 
 
 
