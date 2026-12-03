@@ -301,6 +301,42 @@ width="320" height="220">
 <tr>
 <td align="center" width="360">
 <a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY">
+<big><b>𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</b></big>
+</a>
+</td>
+
+<td align="center" width="360">
+<a href="https://github.com/Dreamerol/AI-SOLUTIONS">
+<big><b>𝗔𝗜 𝗦𝗢𝗟𝗨𝗧𝗜𝗢𝗡𝗦</b></big>
+</a>
+</td>
+
+<td align="center" width="360">
+<a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
+<big><b>𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟 𝗔𝗟𝗚𝗢𝗥𝗜𝗧𝗛𝗠𝗦</b></big>
+</a>
+</td>
+</tr>
+
+</table>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<table align="center">
+
+<tr>
+<td align="center" width="360">
+<a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY">
 <b>𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</b>
 </a>
 </td>
