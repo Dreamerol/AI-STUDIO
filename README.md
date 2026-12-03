@@ -304,18 +304,19 @@ width="320" height="220">
 </a>
 </td>
 
-<td align="center" width="360">
-<a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
-<b>𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟 𝗔𝗟𝗚𝗢𝗥𝗜𝗧𝗛𝗠𝗦</b>
-</a>
-</td>
 
 <td align="center" width="360">
 <a href="https://github.com/Dreamerol/AI-SOLUTIONS">
 <b>𝗔𝗜 𝗦𝗢𝗟𝗨𝗧𝗜𝗢𝗡𝗦</b>
 </a>
 </td>
-</tr>
+
+
+<td align="center" width="360">
+<a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
+<b>𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟 𝗔𝗟𝗚𝗢𝗥𝗜𝗧𝗛𝗠𝗦</b>
+</a>
+</td>
 
 </tr>
 
