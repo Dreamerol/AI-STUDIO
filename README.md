@@ -4,33 +4,6 @@
 
 
 
-<div align="center">
-
-<a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/">
-  <img
-    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-AI-STUDIO.png"
-    width="100%"
-    alt="Mihaela Koseva — AI Studio"
-  />
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<!-- Navigation -->
-
-</div>
-
-
-
-
-
-
-
-
 
 
 <div align="center">
