@@ -9,12 +9,6 @@
 
 
 
-
-
-
-
-
-
 <div align="center">
 
 <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/">
@@ -33,6 +27,36 @@
 
 
 <br>
+
+<br>
+
+<br>
+
+
+
+
+
+
+<div align="center">
+
+<a href="https://github.com/Dreamerol/CARDFOLIO">
+
+<img
+src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/mihaela%20koseva-PYTHON-22.jpg"
+width="100%"
+alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • GitHub: Dreamerol • github.com/Dreamerol • LinkedIn: Mihaela Koseva • Software Engineering • AI Engineer • Applied Machine Learning • Data Science • Python • C++ • Java • SQL • Mihaela Koseva (Михаела Косева)"
+/>
+
+</a>
+
+</div>
+
+
+
+
+
+
+
 
 <br>
 
@@ -121,6 +145,7 @@
 
 
 
+
 ---
 
 
@@ -131,7 +156,76 @@
 
 
 
-<br><br><br>
+
+
+<br><br><br><br>
+
+
+
+
+
+
+
+
+<div align="center">
+
+# ⚛️ <a href="https://dreamerol.github.io/APPLIED-AI-ENGINEER/">𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢</a>  
+
+# <a href="https://www.uni-sofia.bg" target="_blank">𝗙𝗠𝗜, 𝗦𝗼𝗳𝗶𝗮 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆 “𝗦𝘁. 𝗞𝗹𝗶𝗺𝗲𝗻𝘁 𝗢𝗵𝗿𝗶𝗱𝘀𝗸𝗶”</a>
+
+# ∫ Data → Systems
+
+</div>
+
+
+
+
+
+
+
+
+<br><br>
+
+
+
+
+
+<div align="center">
+
+  
+<h2>
+<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • СМГ
+  
+Developed AI-powered software solutions and data-centric systems.<br>
+Worked with <b>Python</b>, <b>Data Science</b>, <b>Machine Learning</b>, and AI technologies to build intelligent, scalable applications.<br><br>
+
+
+Designed and implemented AI workflows, data pipelines, feature engineering solutions, and production-ready components. Applied machine learning algorithms, data analytics, and automation techniques for systems.<br><br>
+
+Integrated AI capabilities into software platforms through ML model development, evaluation, and engineering practices. Built backend services, REST API integrations, and solutions for distributed systems.
+</h2>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br><br><br>
+
+
+
+
 
 
 
