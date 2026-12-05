@@ -235,41 +235,6 @@ Integrated AI capabilities into software platforms through ML model development,
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM">
-  <img 
-    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA%20-%20MULTI%20CAMERA.jpg"
-    width="100%"
-    alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia "
-  />
-</a>
-
-</div>
-
-
-
-
-
-
-
-
-
-
-<br><br><br><br><br>
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div align="center">
-
 <!-- ================= FEATURED ================= -->
 <table align="center">
 
@@ -336,6 +301,45 @@ width="320" height="220">
 </table>
 
 </div>
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+<div align="center">
+
+<a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM">
+  <img 
+    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA%20-%20MULTI%20CAMERA.jpg"
+    width="100%"
+    alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia "
+  />
+</a>
+
+</div>
+
+
+
+
 
 
 
