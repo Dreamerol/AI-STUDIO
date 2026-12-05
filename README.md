@@ -231,26 +231,6 @@ Integrated AI capabilities into software platforms through ML model development,
 
 
 
-<div align="center">
-
-<h1>
-📹 <a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM" target="_blank" style="text-decoration:none;">𝗠𝗨𝗟𝗧𝗜-𝗖𝗔𝗠𝗘𝗥𝗔 𝗦𝗬𝗦𝗧𝗘𝗠</a>
-</h1>
-
-
-</div>
-
-
-
-
-
-
-<br>
-
-
-
-
-
 
 
 <div align="center">
@@ -282,24 +262,6 @@ Integrated AI capabilities into software platforms through ML model development,
 
 
 
-
-
-
-
-<div align="center">
-
-# ⚛️ <a href="https://github.com/Dreamerol">𝗔𝗜 𝗠𝗢𝗗𝗘𝗟𝗦 ∫ 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗠𝗔𝗖𝗛𝗜𝗡𝗘 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚</a>
-
-
-</div>
-
-
-
-
-
-
-
-<br>
 
 
 
@@ -392,25 +354,6 @@ width="320" height="220">
 
 
 
-<div align="center">
-
-<h1>
-👁️ <a href="https://github.com/Dreamerol/COMPUTER-VISION" target="_blank" style="text-decoration:none;">𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡</a>
-</h1>
-
-
-</div>
-
-
-
-
-
-
-<br>
-
-
-
-
 
 
 
@@ -499,33 +442,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 <br><br><br><br><br>
-
-
-
-
-
-
-
-
-
-
-<div align="center">
-
-<h1>
-🧠 <a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY" target="_blank" style="text-decoration:none;">𝗡𝗘𝗨𝗥𝗢𝗦𝗖𝗜𝗘𝗡𝗖𝗘 • 𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</a>
-</h1>
-
-
-</div>
-
-
-
-
-
-
-
-<br>
-
 
 
 
