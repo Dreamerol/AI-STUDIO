@@ -3,10 +3,6 @@
 
 
 
-
-
-
-
 <div align="center">
 
 <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/">
@@ -23,8 +19,6 @@
 
 
 
-
-<br>
 
 <br>
 
@@ -54,12 +48,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
 <br>
-
-
-
 
 
 
@@ -156,7 +145,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
@@ -219,15 +208,32 @@ Integrated AI capabilities into software platforms through ML model development,
 
 
 
-
-<br><br><br><br><br>
-
+<br><br><br>
 
 
 
 
 
 
+
+
+
+
+
+<div align="center">
+
+# ⚛️ <a href="https://github.com/Dreamerol">𝗔𝗜 𝗠𝗢𝗗𝗘𝗟𝗦 ∫ 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗠𝗔𝗖𝗛𝗜𝗡𝗘 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚</a>
+
+
+</div>
+
+
+
+
+
+
+
+<br>
 
 
 
@@ -316,11 +322,35 @@ width="320" height="220">
 
 
 
-<br><br><br><br><br><br><br>
 
 
 
 
+
+<br><br><br><br>
+
+
+
+
+
+
+
+
+<div align="center">
+
+<h1>
+📹 <a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM" target="_blank" style="text-decoration:none;">𝗠𝗨𝗟𝗧𝗜-𝗖𝗔𝗠𝗘𝗥𝗔 𝗦𝗬𝗦𝗧𝗘𝗠</a>
+</h1>
+
+
+</div>
+
+
+
+
+
+
+<br>
 
 
 
@@ -332,7 +362,7 @@ width="320" height="220">
 
 <a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM">
   <img 
-    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA%20-%20MULTI%20CAMERA.jpg"
+    src="https://github.com/Dreamerol/Dreamerol/raw/refs/heads/main/MIHAELA%20KOSEVA%20-%20MULTI%20CAMERA-333.jpg"
     width="100%"
     alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia "
   />
@@ -353,10 +383,36 @@ width="320" height="220">
 
 
 
-<br><br><br><br><br><br><br>
+<br><br><br><br><br>
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+<div align="center">
+
+<h1>
+👁️ <a href="https://github.com/Dreamerol/COMPUTER-VISION" target="_blank" style="text-decoration:none;">𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡</a>
+</h1>
+
+
+</div>
+
+
+
+
+
+
+<br>
 
 
 
@@ -390,11 +446,15 @@ width="320" height="220">
 
 
 
+<br><br><br><br><br>
 
 
 
 
-<br><br><br><br><br><br>
+
+
+
+
 
 
 
@@ -448,7 +508,47 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-<br><br><br>
+
+
+
+
+
+
+
+
+<br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div align="center">
+
+<h1>
+🧠 <a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY" target="_blank" style="text-decoration:none;">𝗡𝗘𝗨𝗥𝗢𝗦𝗖𝗜𝗘𝗡𝗖𝗘 • 𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</a>
+</h1>
+
+
+</div>
+
+
+
+
+
+<br>
+
+
+
+
+
 
 
 
@@ -476,7 +576,17 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-<br><br><br>
+
+
+
+
+<br><br><br><br>
+
+
+
+
+
+
 
 
 
@@ -496,14 +606,12 @@ alt="Mihaela Koseva (Михаела Косева), Sofia University (Софий�
 </td>
 
 
-
 <td>
 <a href="https://github.com/Dreamerol" target="_blank">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Butoni%20GITHUB.png" height="130"
 alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL">
 </a>
 </td>
-
 
 
 <td>
@@ -514,14 +622,12 @@ alt="Mihaela Koseva (Михаела Косева), Sofia University (Софий�
 </td>
 
 
-
 <td>
 <a href="https://github.com/Dreamerol/ALLSTATS" target="_blank">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Butoni%20STATS.png" height="130"
 alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL">
 </a>
 </td>
-
 
 
 <td>
@@ -538,5 +644,20 @@ alt="Mihaela Koseva (Михаела Косева), Sofia University (Софий�
 
 
 
+
+
+
+
+
+
+
 <br><br><br>
+
+
+
+
+
+
+
+
 
