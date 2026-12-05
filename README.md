@@ -151,7 +151,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
+# ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://dreamerol.github.io/APPLIED-AI-ENGINEER/) — 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔
 
 
 <div align="center">
