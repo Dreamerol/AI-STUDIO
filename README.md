@@ -297,7 +297,7 @@ width="320" height="220">
 <tr>
 <td align="center" width="360">
 <a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY">
-<big><b>𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</b></big>
+<big><b>𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧</b></big>
 </a>
 </td>
 
