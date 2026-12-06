@@ -428,16 +428,6 @@ width="320" height="220">
 
 
 
-
-
-
-
-
-
-
-
-
-
 <h2 align="center">⭐ Explore repos & star what you find interesting</h2>
 
 
@@ -475,25 +465,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <br><br><br>
-
-
-
-
 
 
 
@@ -526,9 +498,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-
-
-
 <div align="center">
 
 <a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY" target="_blank">
@@ -551,13 +520,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-
-
 <br><br><br>
-
-
-
-
 
 
 
