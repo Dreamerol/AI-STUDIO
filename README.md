@@ -297,7 +297,7 @@ width="320" height="220">
 <tr>
 <td align="center" width="360">
 <a href="https://github.com/Dreamerol/PLACEBO-EFFECT-ML">
-<big><b>𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧</b></big>
+<big><b>𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 𝗠𝗟</b></big>
 </a>
 </td>
 
