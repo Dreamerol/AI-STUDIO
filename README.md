@@ -129,10 +129,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-
-
 ---
 
 
@@ -141,7 +137,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<br><br>
+<br>
 
 
 
@@ -201,7 +197,7 @@ Integrated AI capabilities into software platforms through ML model development,
 
 
 
-<br><br><br>
+<br><br>
 
 
 
@@ -320,7 +316,7 @@ width="320" height="220">
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
@@ -376,7 +372,7 @@ width="320" height="220">
 
 
 
-<br><br><br><br><br>
+<br><br><br><br>
 
 
 
@@ -439,7 +435,7 @@ width="320" height="220">
 
 
 
-<br><br><br><br><br>
+<br><br><br><br>
 
 
 
@@ -509,7 +505,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
@@ -573,7 +569,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
