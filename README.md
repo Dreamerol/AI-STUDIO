@@ -309,7 +309,7 @@ width="320" height="220">
 
 <td align="center" width="360">
 <a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
-<big><b>𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟 𝗔𝗟𝗚𝗢𝗥𝗜𝗧𝗛𝗠𝗦</b></big>
+<big><b>𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟</b></big>
 </a>
 </td>
 </tr>
