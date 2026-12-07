@@ -519,33 +519,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 <div align="center">
 
 <a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY" target="_blank">
-
-<img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-NN.jpg" width="100%" alt="Neuroscience SNN"/>
-
-</a>
-
-</div>
-
-
-
-
-
-
-
-
-<br><br><br>
-
-
-
-
-
-
-
-
-
-<div align="center">
-
-<a href="https://github.com/Dreamerol/AI-STUDIO" target="_blank">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/NN_23.JPG" 
     width="100%"
