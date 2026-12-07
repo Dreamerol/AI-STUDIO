@@ -490,7 +490,28 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/AI-STUDIO" target="_blank">
+<h1>
+🧠 <a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY" target="_blank" style="text-decoration:none;">𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</a>
+</h1>
+
+
+</div>
+
+
+
+
+
+
+<br>
+
+
+
+
+
+
+<div align="center">
+
+<a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY" target="_blank">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-AI%20STUDIO.png" 
     width="100%"
@@ -515,80 +536,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 <br><br><br>
 
-
-
-
-
-
-
-
-
-
-
-
-<br><br><br><br>
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div align="center">
-
-<h1>
-🧠 <a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY" target="_blank" style="text-decoration:none;">𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</a>
-</h1>
-
-
-</div>
-
-
-
-
-
-
-<br>
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div align="center">
-
-<a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY" target="_blank">
-  <img 
-    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/NN_23.JPG" 
-    width="100%"
-    alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva, Михаела Косева, Neuroscience, Spiking Neural Networks, Neural Networks, Machine Learning"
-    />
-  </a>
-
-
-</div>
-
-
-
-
-
-
-
-
-<br><br><br>
 
 
 
