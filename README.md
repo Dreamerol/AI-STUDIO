@@ -374,7 +374,7 @@ width="320" height="220">
 <div align="center">
 
 <h1>
-👁️ <a href="https://github.com/Dreamerol/COMPUTER-VISION" target="_blank" style="text-decoration:none;">𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗜𝗕𝗥𝗔𝗥𝗬</a>
+👁️ <a href="https://github.com/Dreamerol/COMPUTER-VISION" target="_blank" style="text-decoration:none;">𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕</a>
 </h1>
 
 
