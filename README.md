@@ -171,32 +171,24 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-
-
 <br>
-
 
 
 
 
 <div align="center">
 
-  
+
 <h2>
-<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • СМГ
-  
-Developed AI-powered software solutions and data-centric systems.<br>
-Worked with <b>Python</b>, <b>Data Science</b>, <b>Machine Learning</b>, and AI technologies to build intelligent, scalable applications.<br><br>
+<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ).
+AI / Machine Learning Engineer · <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard — Globally #2 (S+, 930/1000, Dec 2026)</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient (2026)</a> · FMI Mathematics Competition Laureate — Exam-free Admission (2024)<br><br>
 
+Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
 
-Designed and implemented AI workflows, data pipelines, feature engineering solutions, and production-ready components. Applied machine learning algorithms, data analytics, and automation techniques for systems.<br><br>
+Strong software engineering background in <strong>Python, Java, Clojure, REST APIs, distributed systems, and backend development</strong>. Experienced in algorithm design, functional programming, data processing, and automation, with practical work involving <strong>AI workflows, data pipelines, feature engineering, and production-oriented software components</strong>. Focused on building scalable and maintainable systems through sound engineering principles.<br><br>
 
-Integrated AI capabilities into software platforms through ML model development, evaluation, and engineering practices. Built backend services, REST API integrations, and solutions for distributed systems.
+Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable and production-oriented AI systems.
 </h2>
-
-
 
 </div>
 
@@ -206,17 +198,7 @@ Integrated AI capabilities into software platforms through ML model development,
 
 
 
-
-
-
-
-
-
 <br><br><br>
-
-
-
-
 
 
 
