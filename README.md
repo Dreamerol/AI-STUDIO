@@ -438,9 +438,13 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 ⚛️  <a
   href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL"
   title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia">𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚 & 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟</h1>
-<br><span style="font-size:4.5em; display:inline-block; font-weight:bold;"><code style="font-family:inherit;">Deep Learning · RAG · Embeddings · NLP</code></span>
 
-</div>
+
+<h1>
+  <a>Deep Learning · RAG · Embeddings · NLP</a>
+<h1> 
+
+  </div>
 
 
 
