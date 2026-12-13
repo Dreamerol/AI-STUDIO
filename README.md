@@ -470,6 +470,9 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
+<h1>
+  <a>Spiking Neural Networks · Neuroscience · Python</a>
+<h1> 
 
 
 <div align="center">
