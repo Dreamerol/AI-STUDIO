@@ -186,7 +186,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 width="320" height="220">
 </a>
 <br><b>𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</b>
-<br><code>PyTorch · CNN · Deep Learning</code>
+<br><code style="white-space:nowrap;">PyTorch · CNN · Deep Learning</code>
 </td>
 
 <td align="center" width="360">
@@ -195,7 +195,7 @@ width="320" height="220">
 width="320" height="220">
 </a>
 <br><b>𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥</b>
-<br><code>Machine Learning · Regression · Python</code>
+<br><code style="white-space:nowrap;">Machine Learning · Regression · Python</code>
 </td>
 
 <td align="center" width="360">
@@ -204,7 +204,7 @@ width="320" height="220">
 width="320" height="220">
 </a>
 <br><b>𝗠𝗟 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦</b>
-<br><code>Data Science · Statistics · Pandas</code>
+<br><code style="white-space:nowrap;">Data Science · Statistics · Pandas</code>
 </td>
 
 </tr>
@@ -229,21 +229,21 @@ width="320" height="220">
 <a href="https://github.com/Dreamerol/PLACEBO-EFFECT-ML">
 <big><b>𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 𝗠𝗟</b></big>
 </a>
-<br><code>Machine Learning · Statistics · Python</code>
+<br><code style="white-space:nowrap;">Machine Learning · Statistics · Python</code>
 </td>
 
 <td align="center" width="360">
 <a href="https://github.com/Dreamerol/AI-SOLUTIONS">
 <big><b>𝗔𝗜 𝗦𝗢𝗟𝗨𝗧𝗜𝗢𝗡𝗦</b></big>
 </a>
-<br><code>Deep Learning · PyTorch · Python</code>
+<br><code style="white-space:nowrap;">Deep Learning · PyTorch · Python</code>
 </td>
 
 <td align="center" width="360">
 <a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
 <big><b>𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟</b></big>
 </a>
-<br><code>RAG · Embeddings · Vector Search</code>
+<br><code style="white-space:nowrap;">RAG · Embeddings · Vector Search</code>
 </td>
 </tr>
 
@@ -270,7 +270,7 @@ width="320" height="220">
 <h1>
 📹 <a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM" target="_blank" style="text-decoration:none;">𝗠𝗨𝗟𝗧𝗜-𝗖𝗔𝗠𝗘𝗥𝗔 𝗦𝗬𝗦𝗧𝗘𝗠 · 𝟯𝗗 𝗩𝗜𝗦𝗜𝗢𝗡 & 𝗗𝗘𝗣𝗧𝗛 𝗘𝗦𝗧𝗜𝗠𝗔𝗧𝗜𝗢𝗡</a>
 </h1>
-<br><code>Computer Vision · Depth Estimation · 3D Vision · OpenCV</code>
+<br><span style="font-size:2.25em; display:inline-block;"><code>Computer Vision · Depth Estimation · 3D Vision · OpenCV</code></span>
 
 
 </div>
@@ -325,7 +325,7 @@ width="320" height="220">
 <h1>
 👁️ <a href="https://github.com/Dreamerol/COMPUTER-VISION-LAB" target="_blank" style="text-decoration:none;">𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕 • 𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚</a></a>
 </h1>
-<br><code>PyTorch · CNN · Object Detection · OpenCV</code>
+<br><span style="font-size:2.25em; display:inline-block;"><code>PyTorch · CNN · Object Detection · OpenCV</code></span>
 
 
 </div>
@@ -425,7 +425,7 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 ⚛️  <a
   href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL"
   title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia">𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚 & 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟</h1>
-<br><code>Deep Learning · RAG · Embeddings · NLP</code>
+<br><span style="font-size:2.25em; display:inline-block;"><code>Deep Learning · RAG · Embeddings · NLP</code></span>
 
 </div>
 
@@ -608,6 +608,11 @@ alt="Mihaela Koseva (Михаела Косева), Sofia University (Софий�
 
 
 <br><br><br>
+
+
+
+
+
 
 
 
