@@ -271,14 +271,12 @@ width="320" height="220">
 </h1>
 
 
-<h2>
+<h1>
   <a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM" target="_blank" style="text-decoration:none;">Computer Vision · Depth Estimation · 3D Vision · OpenCV</a>
-<h2> 
+<h1> 
 
 
-<h2>
-<br><span style="font-size:5.0em; display:inline-block; font-weight:bold;"><code style="font-family:inherit;">Computer Vision · Depth Estimation · 3D Vision · OpenCV</code></span>
-<h2> 
+
 
 
 
