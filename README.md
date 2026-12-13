@@ -140,12 +140,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
 <br><br>
-
-
-
-
 
 
 
@@ -162,11 +157,8 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
 <div align="center">
 
-<!-- ================= FEATURED ================= -->
 <table align="center">
 
 <tr>
