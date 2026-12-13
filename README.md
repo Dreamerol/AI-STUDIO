@@ -27,7 +27,7 @@ width="320" height="220">
 width="320" height="220">
 </a>
 <br><b>𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥</b>
-<h3><a>Machine Learning · Regression · Python</a></h3>
+<h3><a>Machine Learning · Python</a></h3>
 </td>
 
 <td align="center" width="360">
