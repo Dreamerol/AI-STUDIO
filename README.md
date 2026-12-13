@@ -321,11 +321,6 @@ width="320" height="220">
 
 
 
-<br>
-
-
-
-
 
 
 
@@ -418,13 +413,6 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 <h1> 
 
   </div>
-
-
-
-
-
-
-<br>
 
 
 
