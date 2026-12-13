@@ -258,10 +258,11 @@ width="320" height="220">
 
 
 
+
 <div align="center">
 
 <h1>
-📹 <a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM" target="_blank" style="text-decoration:none;">𝗠𝗨𝗟𝗧𝗜-𝗖𝗔𝗠𝗘𝗥𝗔 𝗦𝗬𝗦𝗧𝗘𝗠</a>
+👁️ <a href="https://github.com/Dreamerol/COMPUTER-VISION-LAB" target="_blank" style="text-decoration:none;">𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕 • 𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚</a></a>
 </h1>
 
 
@@ -282,9 +283,9 @@ width="320" height="220">
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM">
+<a href="https://github.com/Dreamerol/COMPUTER-VISION-LAB">
   <img 
-    src="https://github.com/Dreamerol/Dreamerol/raw/refs/heads/main/MIHAELA%20KOSEVA%20-%20MULTI%20CAMERA-333.jpg"
+    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-COMPUTER%20VISION.png"
     width="100%"
     alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia "
   />
@@ -352,10 +353,11 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
+
 <div align="center">
 
 <h1>
-👁️ <a href="https://github.com/Dreamerol/COMPUTER-VISION-LAB" target="_blank" style="text-decoration:none;">𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕 • 𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚</a></a>
+📹 <a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM" target="_blank" style="text-decoration:none;">𝗠𝗨𝗟𝗧𝗜-𝗖𝗔𝗠𝗘𝗥𝗔 𝗦𝗬𝗦𝗧𝗘𝗠</a>
 </h1>
 
 
@@ -376,16 +378,15 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/COMPUTER-VISION-LAB">
+<a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM">
   <img 
-    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-COMPUTER%20VISION.png"
+    src="https://github.com/Dreamerol/Dreamerol/raw/refs/heads/main/MIHAELA%20KOSEVA%20-%20MULTI%20CAMERA-333.jpg"
     width="100%"
     alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia "
   />
 </a>
 
 </div>
-
 
 
 
