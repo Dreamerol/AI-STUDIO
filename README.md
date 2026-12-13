@@ -332,7 +332,13 @@ width="320" height="220">
 <h1>
 👁️ <a href="https://github.com/Dreamerol/COMPUTER-VISION-LAB" target="_blank" style="text-decoration:none;">𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕 • 𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚</a></a>
 </h1>
-<br><span style="font-size:4.5em; display:inline-block; font-weight:bold;"><code style="font-family:inherit;">PyTorch · CNN · Object Detection · OpenCV</code></span>
+
+
+<h1>
+  <a>PyTorch · CNN · Object Detection · OpenCV</a>
+<h1> 
+
+
 
 
 </div>
