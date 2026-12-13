@@ -5,130 +5,6 @@
 
 
 
-<br><br><br>
-
-
-
-
-
-
-
-
-<div align="center">
-
-# ⚛️ <a href="https://github.com/Dreamerol">𝗔𝗜 𝗠𝗢𝗗𝗘𝗟𝗦 ∫ 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗠𝗔𝗖𝗛𝗜𝗡𝗘 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚</a>
-
-
-</div>
-
-
-
-
-
-
-
-
-
-<div align="center">
-
-<!-- ================= FEATURED ================= -->
-<table align="center">
-
-<tr>
-
-<td align="center" width="360">
-<a href="https://github.com/Dreamerol/NEURAL-NETWORKS">
-<img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/ZZZZZZZZZNNNNN777.jpg"
-width="320" height="220">
-</a>
-<br><b>𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</b>
-<br><code style="white-space:nowrap; font-weight:bold; font-family:inherit;">PyTorch · CNN · Deep Learning</code>
-</td>
-
-<td align="center" width="360">
-<a href="https://github.com/Dreamerol/PROFIT-PREDICTOR-ML">
-<img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/ZZZZZZZZZZZZPROFIT7777.jpg"
-width="320" height="220">
-</a>
-<br><b>𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥</b>
-<br><code style="white-space:nowrap; font-weight:bold; font-family:inherit;">Machine Learning · Regression · Python</code>
-</td>
-
-<td align="center" width="360">
-<a href="https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS">
-<img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/PLACEBO777.JPG"
-width="320" height="220">
-</a>
-<br><b>𝗠𝗟 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦</b>
-<br><code style="white-space:nowrap; font-weight:bold; font-family:inherit;">Data Science · Statistics · Pandas</code>
-</td>
-
-</tr>
-
-
-
-
-
-<br>
-<br>
-
-
-
-
-
-
-
-<table align="center">
-
-<tr>
-<td align="center" width="360">
-<a href="https://github.com/Dreamerol/PLACEBO-EFFECT-ML">
-<big><b>𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 𝗠𝗟</b></big>
-</a>
-<br><code style="white-space:nowrap; font-weight:bold; font-family:inherit;">Machine Learning · Statistics · Python</code>
-</td>
-
-<td align="center" width="360">
-<a href="https://github.com/Dreamerol/AI-SOLUTIONS">
-<big><b>𝗔𝗜 𝗦𝗢𝗟𝗨𝗧𝗜𝗢𝗡𝗦</b></big>
-</a>
-<br><code style="white-space:nowrap; font-weight:bold; font-family:inherit;">Deep Learning · PyTorch · Python</code>
-</td>
-
-<td align="center" width="360">
-<a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
-<big><b>𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟</b></big>
-</a>
-<br><code style="white-space:nowrap; font-weight:bold; font-family:inherit;">RAG · Embeddings · Vector Search</code>
-</td>
-</tr>
-
-</table>
-
-</div>
-
-
-
-
-
-
-
-
-
-
------------------------------------------------------------------------------
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -266,7 +142,8 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<br><br>
+
+<br><br><br>
 
 
 
@@ -303,6 +180,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 width="320" height="220">
 </a>
 <br><b>𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</b>
+<br><code style="white-space:nowrap; font-weight:bold; font-family:inherit;">PyTorch · CNN · Deep Learning</code>
 </td>
 
 <td align="center" width="360">
@@ -311,6 +189,7 @@ width="320" height="220">
 width="320" height="220">
 </a>
 <br><b>𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥</b>
+<br><code style="white-space:nowrap; font-weight:bold; font-family:inherit;">Machine Learning · Regression · Python</code>
 </td>
 
 <td align="center" width="360">
@@ -319,6 +198,7 @@ width="320" height="220">
 width="320" height="220">
 </a>
 <br><b>𝗠𝗟 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦</b>
+<br><code style="white-space:nowrap; font-weight:bold; font-family:inherit;">Data Science · Statistics · Pandas</code>
 </td>
 
 </tr>
@@ -329,8 +209,6 @@ width="320" height="220">
 
 <br>
 <br>
-<br>
-
 
 
 
@@ -345,24 +223,31 @@ width="320" height="220">
 <a href="https://github.com/Dreamerol/PLACEBO-EFFECT-ML">
 <big><b>𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 𝗠𝗟</b></big>
 </a>
+<br><code style="white-space:nowrap; font-weight:bold; font-family:inherit;">Machine Learning · Statistics · Python</code>
 </td>
 
 <td align="center" width="360">
 <a href="https://github.com/Dreamerol/AI-SOLUTIONS">
 <big><b>𝗔𝗜 𝗦𝗢𝗟𝗨𝗧𝗜𝗢𝗡𝗦</b></big>
 </a>
+<br><code style="white-space:nowrap; font-weight:bold; font-family:inherit;">Deep Learning · PyTorch · Python</code>
 </td>
 
 <td align="center" width="360">
 <a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
 <big><b>𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟</b></big>
 </a>
+<br><code style="white-space:nowrap; font-weight:bold; font-family:inherit;">RAG · Embeddings · Vector Search</code>
 </td>
 </tr>
 
 </table>
 
 </div>
+
+
+
+
 
 
 
