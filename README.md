@@ -142,6 +142,8 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
+
+
 <div align="center">
 
 <table align="center">
@@ -247,6 +249,7 @@ width="320" height="220">
 
 
 
+<br>
 
 
 
@@ -300,8 +303,7 @@ width="320" height="220">
 
 
 
-
-
+<br>
 
 
 
@@ -400,6 +402,8 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
   </div>
 
 
+<br>
+
 
 <div align="center">
 
@@ -484,10 +488,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-
-
 <br>
-
 
 
 
