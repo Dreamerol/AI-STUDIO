@@ -224,7 +224,8 @@ width="320" height="220">
 
 
 
-<br><br><br><br>
+
+<br><br><br><br><br>
 
 
 
@@ -332,6 +333,8 @@ width="320" height="220">
 
 
 
+
+
 <div align="center">
 
 <h1>⚛️ <a href="https://dreamerol.github.io/APPLIED-AI-ENGINEER/">𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢 - 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔</a>  </h1>
@@ -370,7 +373,9 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
-<br><br><br>
+
+<br><br><br><br><br>
+
 
 
 
@@ -416,8 +421,8 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
+<br><br><br><br><br>
 
-<br><br><br>
 
 
 
@@ -448,9 +453,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 </p>
 
 </div>
-
-
-
 
 
 
