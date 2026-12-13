@@ -149,10 +149,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 # ⚛️ <a href="https://github.com/Dreamerol">𝗔𝗜 𝗠𝗢𝗗𝗘𝗟𝗦 ∫ 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗠𝗔𝗖𝗛𝗜𝗡𝗘 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚</a>
 
-
 </div>
-
-
 
 
 
@@ -194,9 +191,6 @@ width="320" height="220">
 
 
 
-<br>
-<br>
-<br>
 <br>
 <br>
 
