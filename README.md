@@ -163,7 +163,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 width="320" height="220">
 </a>
 <br><b>𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</b>
-<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>PyTorch · CNN · Deep Learning</a></h3>
+<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>PyTorch · CNN</a></h3>
 </td>
 
 <td align="center" width="360">
@@ -172,7 +172,7 @@ width="320" height="220">
 width="320" height="220">
 </a>
 <br><b>𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥</b>
-<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>Machine Learning · Python</a></h3>
+<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>ML · Python</a></h3>
 </td>
 
 <td align="center" width="360">
@@ -181,7 +181,7 @@ width="320" height="220">
 width="320" height="220">
 </a>
 <br><b>𝗠𝗟 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦</b>
-<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>Data Science · Statistics · Pandas</a></h3>
+<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>Data Science · Statistics</a></h3>
 </td>
 
 </tr>
@@ -200,21 +200,21 @@ width="320" height="220">
 <a href="https://github.com/Dreamerol/PLACEBO-EFFECT-ML">
 <big><b>𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 𝗠𝗟</b></big>
 </a>
-<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>Machine Learning · Statistics</a></h3>
+<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>ML · Statistics</a></h3>
 </td>
 
 <td align="center" width="360">
 <a href="https://github.com/Dreamerol/AI-SOLUTIONS">
 <big><b>𝗔𝗜 𝗦𝗢𝗟𝗨𝗧𝗜𝗢𝗡𝗦</b></big>
 </a>
-<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>Deep Learning · PyTorch · Python</a></h3>
+<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>Deep Learning · PyTorch</a></h3>
 </td>
 
 <td align="center" width="360">
 <a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
 <big><b>𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟</b></big>
 </a>
-<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>RAG · Embeddings · Vector Search</a></h3>
+<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>RAG · Vector Search</a></h3>
 </td>
 </tr>
 
