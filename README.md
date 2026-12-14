@@ -158,7 +158,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 width="320" height="220">
 </a>
 <br><b>𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</b>
-<h3><a>PyTorch · CNN · Deep Learning</a></h3>
+<h3><a>PyTorch · CNN</a></h3>
 </td>
 
 <td align="center" width="360">
@@ -167,7 +167,7 @@ width="320" height="220">
 width="320" height="220">
 </a>
 <br><b>𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥</b>
-<h3><a>Machine Learning · Python</a></h3>
+<h3><a>Machine Learning</a></h3>
 </td>
 
 <td align="center" width="360">
@@ -209,7 +209,7 @@ width="320" height="220">
 <a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
 <big><b>𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟</b></big>
 </a>
-<h3><a>RAG · Embeddings · Vector Search</a></h3>
+<h3><a>RAG · Embeddings</a></h3>
 </td>
 </tr>
 
