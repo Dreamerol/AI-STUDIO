@@ -245,9 +245,9 @@ width="320" height="220">
 </h1>
 
 
-<h1>
+<h2>
   <a>Computer Vision · Depth Estimation · 3D Vision · OpenCV</a>
-</h1> 
+</h2> 
 
 </div>
 
@@ -294,9 +294,9 @@ width="320" height="220">
 </h1>
 
 
-<h1>
+<h2>
   <a>PyTorch · CNN · Object Detection · OpenCV</a>
-</h1> 
+</h2> 
 
 
 </div>
@@ -391,9 +391,9 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
   title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia">𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚 & 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟</a></h1>
 
 
-<h1>
+<h2>
   <a>Deep Learning · RAG · Embeddings · NLP</a>
-</h1> 
+</h2> 
 
   </div>
 
