@@ -3,6 +3,82 @@
 
 
 
+<div align="center">
+
+<table align="center">
+
+<tr>
+
+<td align="center" width="360">
+<a href="https://github.com/Dreamerol/NEURAL-NETWORKS">
+<img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/ZZZZZZZZZNNNNN777.jpg"
+width="320" height="220">
+</a>
+<br><b>𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</b>
+<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>PyTorch · CNN</a></h3>
+</td>
+
+<td align="center" width="360">
+<a href="https://github.com/Dreamerol/PROFIT-PREDICTOR-ML">
+<img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/ZZZZZZZZZZZZPROFIT7777.jpg"
+width="320" height="220">
+</a>
+<br><b>𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥</b>
+<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>ML · Python</a></h3>
+</td>
+
+<td align="center" width="360">
+<a href="https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS">
+<img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/PLACEBO777.JPG"
+width="320" height="220">
+</a>
+<br><b>𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦</b>
+<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>Data Science · Statistics</a></h3>
+</td>
+
+</tr>
+
+</table>
+
+
+<br>
+
+
+
+<table align="center">
+
+<tr>
+<td align="center" width="360">
+<a href="https://github.com/Dreamerol/PLACEBO-EFFECT-ML">
+<big><b>𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗠𝗟</b></big>
+</a>
+<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>ML · Statistics</a></h3>
+</td>
+
+<td align="center" width="360">
+<a href="https://github.com/Dreamerol/AI-SOLUTIONS">
+<big><b>𝗔𝗜 𝗦𝗢𝗟𝗨𝗧𝗜𝗢𝗡𝗦</b></big>
+</a>
+<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>Deep Learning · PyTorch</a></h3>
+</td>
+
+<td align="center" width="360">
+<a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
+<big><b>𝗔𝗜 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟</b></big>
+</a>
+<h3 style="font-size:15px; font-weight:600; opacity:0.75;"><a>RAG · Vector Search</a></h3>
+</td>
+</tr>
+
+</table>
+
+</div>
+
+
+
+
+----------------------------------
+
 
 
 <div align="center">
