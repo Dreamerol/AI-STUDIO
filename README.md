@@ -176,7 +176,7 @@ width="320" height="220">
 width="320" height="220">
 </a>
 <br><b>𝗠𝗟 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦</b>
-<h3><a>Data Science · Statistics · Pandas</a></h3>
+<h3><a>Statistics · Pandas</a></h3>
 </td>
 
 </tr>
@@ -195,14 +195,14 @@ width="320" height="220">
 <a href="https://github.com/Dreamerol/PLACEBO-EFFECT-ML">
 <big><b>𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 𝗠𝗟</b></big>
 </a>
-<h3><a>Machine Learning · Statistics</a></h3>
+<h3><a>Machine Learning</a></h3>
 </td>
 
 <td align="center" width="360">
 <a href="https://github.com/Dreamerol/AI-SOLUTIONS">
 <big><b>𝗔𝗜 𝗦𝗢𝗟𝗨𝗧𝗜𝗢𝗡𝗦</b></big>
 </a>
-<h3><a>Deep Learning · PyTorch · Python</a></h3>
+<h3><a>PyTorch · Python</a></h3>
 </td>
 
 <td align="center" width="360">
