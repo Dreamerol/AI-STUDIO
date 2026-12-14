@@ -195,7 +195,7 @@ width="320" height="220">
 <a href="https://github.com/Dreamerol/PLACEBO-EFFECT-ML">
 <big><b>𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 𝗠𝗟</b></big>
 </a>
-<h3><a>Machine Learning</a></h3>
+<h3><a>Data Science</a></h3>
 </td>
 
 <td align="center" width="360">
